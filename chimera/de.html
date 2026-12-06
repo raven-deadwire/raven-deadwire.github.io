@@ -53,6 +53,13 @@ nav.lang a{border:1px solid var(--line);border-radius:6px;padding:8px 14px;text-
 </div>
 <p>Linux benötigt OBS aus den Paketen der Distribution (Flatpak und Snap werden nicht unterstützt) und glibc 2.38 oder neuer; das Editorfenster braucht X11 (unter Wayland XWayland). Das macOS-Modul ist noch nicht notarisiert. Diese Pakete wurden mit 1.4.1-beta.1 veröffentlicht; 1.7.0-beta.1 enthält keine neuen OBS-Pakete. <a href="https://github.com/raven-deadwire/SpectralForge-Chimera-Amp-Matrix/releases/download/v1.4.1-beta.1/chimera-obs-SHA256SUMS.txt">Prüfsummen</a></p>
 
+<h2>AAX-Testbuild (nur Pro Tools Developer)</h2>
+<p><strong>Achtung: Dieser AAX-Build ist nicht PACE-signiert und lädt nicht im normalen (Retail-)Pro Tools.</strong> Er lädt nur in Pro Tools Developer, das keine Sessions speichern kann, und wurde noch in keinem Pro Tools geladen. Für den normalen Einsatz das VST3/AU oben installieren.</p>
+<div class="dl">
+<a href="https://github.com/raven-deadwire/SpectralForge-Chimera-Amp-Matrix/releases/download/v1.7.0-beta.1-aax-dev/SpectralForge-Chimera-1.7.0-beta.1-6cc51ec2fc-windows-AAX-UNSIGNED-DEVELOPMENT.zip">AAX-Testbuild für Windows x64<small>SpectralForge-Chimera-1.7.0-beta.1-6cc51ec2fc-windows-AAX-UNSIGNED-DEVELOPMENT.zip</small></a><a href="https://github.com/raven-deadwire/SpectralForge-Chimera-Amp-Matrix/releases/download/v1.7.0-beta.1-aax-dev/SpectralForge-Chimera-1.7.0-beta.1-6cc51ec2fc-macos-AAX-UNSIGNED-DEVELOPMENT.zip">AAX-Testbuild für macOS (Universal, macOS 12+)<small>SpectralForge-Chimera-1.7.0-beta.1-6cc51ec2fc-macos-AAX-UNSIGNED-DEVELOPMENT.zip</small></a>
+</div>
+<p>Gleiche Quelle und gleicher Lizenzzeitraum wie 1.7.0-beta.1. Alle Hosts schließen, entpacken und im entpackten Ordner in einem Administrator-Terminal <code>python aax_native.py install --package . --acknowledge-developer-only</code> ausführen (unter macOS <code>sudo python3</code>); Python 3.9+ ist nötig. <a href="https://github.com/raven-deadwire/SpectralForge-Chimera-Amp-Matrix/releases/tag/v1.7.0-beta.1-aax-dev">Release Notes, Entfernen und Prüfsummen</a></p>
+
 <h2>Lizenzzeitraum</h2>
 <div class="lic"><p>Diese Beta darf bis <strong>31.08.2027, 23:59 KST</strong> (31.08.2027, 14:59 UTC) verwendet werden. SETTINGS zeigt die verbleibende Zeit; 14 Tage vorher erscheint eine Warnung.</p><p>Bereits geöffnete Instanzen laufen nach dem Ablauf weiter. Danach geöffnete Instanzen behalten ihren Zustand, die Ausgabe ist stumm.</p><p>Ein bestätigter <strong>Beta-Tester-Code</strong> (SETTINGS → <em>Enter beta tester code...</em>) hebt den Ablauf auf diesem Computer unbefristet auf.</p></div>
 
@@ -78,7 +85,7 @@ nav.lang a{border:1px solid var(--line);border-radius:6px;padding:8px 14px;text-
 <p><small>Aufgenommen aus dem 1.4.0-beta.1-Quellstand (Linux, 100 %).</small></p>
 
 <h2>Bekannte Einschränkungen</h2>
-<ul><li>Dies ist eine Beta, keine stabile Version. Automatische Builds und Tests bestehen auf Windows, macOS und Linux; 107 strenge Prüfungen sind nicht ausgeführt und offengelegt.</li><li>Echtes Gitarren-/Bass-DI-Probehören und die Abnahme in echten DAWs/Audiogeräten stehen noch aus.</li><li>Die Installer sind noch nicht öffentlich signiert bzw. notarisiert. AAX ist nicht enthalten.</li><li>Bestehende Projekte behalten ihren Klang, außer Projekten mit Metro Clean (siehe Neu in 1.5). Neue Parameter werden angehängt und starten ausgeschaltet.</li></ul>
+<ul><li>Dies ist eine Beta, keine stabile Version. Automatische Builds und Tests bestehen auf Windows, macOS und Linux; 107 strenge Prüfungen sind nicht ausgeführt und offengelegt.</li><li>Echtes Gitarren-/Bass-DI-Probehören und die Abnahme in echten DAWs/Audiogeräten stehen noch aus.</li><li>Die Installer sind noch nicht öffentlich signiert bzw. notarisiert. Es gibt kein signiertes AAX; der AAX-Testbuild oben ist unsigniert und nur für Pro Tools Developer.</li><li>Bestehende Projekte behalten ihren Klang, außer Projekten mit Metro Clean (siehe Neu in 1.5). Neue Parameter werden angehängt und starten ausgeschaltet.</li></ul>
 
 <nav class="lang" aria-label="Andere Sprachen">
 <a href="./" lang="en">English</a><a href="ko.html" lang="ko">한국어</a><a href="de.html" lang="de" aria-current="page">Deutsch</a>
