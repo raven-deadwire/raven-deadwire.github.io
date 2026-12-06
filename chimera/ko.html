@@ -56,6 +56,12 @@ nav.lang a{border:1px solid var(--line);border-radius:6px;padding:8px 14px;text-
 <h2>라이선스 유효기간</h2>
 <div class="lic"><p>이 베타는 <strong>2027-08-31 23:59 KST</strong>(2027-08-31 14:59 UTC)까지 사용할 수 있습니다. SETTINGS에 남은 시간이 표시되고, 14일 전부터 경고합니다.</p><p>이미 열려 있는 인스턴스는 만료 후에도 계속 동작합니다. 만료 후 새로 연 인스턴스는 설정을 보존한 채 출력이 꺼집니다.</p><p>인증된 <strong>베타테스터 코드</strong>(SETTINGS → <em>Enter beta tester code...</em>)를 입력하면 그 컴퓨터에서 만료가 무기한 해제됩니다.</p></div>
 
+<h2>1.7의 새 기능</h2>
+<ul><li><strong>앰프 헤드 6종 추가</strong>(선택 가능 모델 138종: AMP 36, PRE 51, POST 39, CREATIVE 9, SYNTH 3): Twinstone·Sovereign 20(클린), Railspike·Skybolt(크런치), Atelier 100·Weald 50(리드). Chimera 고유 설계이며 하드웨어를 측정하거나 캡처한 것이 아닙니다. 아직 아무도 들어 보지 않았고, 모든 결과는 생성한 신호로 잰 숫자입니다.</li><li><strong>SYNTH 입력 녹음(REC):</strong> Sample 모드에서 플러그인 입력을 최대 20초 녹음해 그 오실레이터의 샘플로 넣습니다. 생성한 신호로만 시험했고 기타로는 해 보지 않았습니다.</li><li><strong>SYNTH 이펙트 끌어 옮기기:</strong> 이펙트 패널의 손잡이를 끌어 랙의 원하는 자리에 놓습니다.</li><li><strong>새 패널 그림:</strong> PRE 페달 12종, POST 랙 18종, CREATIVE 9종, SYNTH 엔진 3종. 소리, 모델 ID, 컨트롤 위치는 그대로입니다.</li><li><strong>설명서:</strong> 그림이 들어간 빠른 시작, 실제 화면 예, Tight Rhythm 따라 하기가 추가됐습니다.</li><li>저장된 프로젝트의 소리는 같습니다. 새 헤드를 쓰는 프로젝트를 1.6.0-beta.1에서 열면 그 헤드가 없습니다.</li></ul>
+
+<h2>1.6의 새 기능</h2>
+<ul><li><strong>SYNTH 페이지:</strong> 내장 테이블 9종과 오디오 파일 가져오기를 갖춘 웨이브테이블 오실레이터, 두 번째 필터, 보이스별 디스토션, 16스텝 시퀀서, 매크로 4개, 이펙트 랙(코러스·페이저·딜레이·리버브·EQ), 팩토리 프리셋 21개가 든 프리셋 브라우저.</li><li><strong>CREATIVE가 별도 페이지가 됩니다</strong>(모델 타일 9개). Gate Slicer는 패턴 12개와 직접 만드는 16스텝 패턴, Laser Zap(이전 이름 Zap Sweep)은 Pitch dive·Pitch rise·Filter sweep 모드, PLACEMENT로 이펙트 위치를 고릅니다.</li><li><strong>POST: 섹션마다 슬롯 4개</strong>(1.5는 2개). 슬롯 3·4는 꺼진 채 시작합니다. 모든 섹션에서 네 슬롯을 다 켜면 CPU 부담이 큽니다.</li><li><strong>POST 리버브:</strong> 프리딜레이, 로우 컷, 톤, 폭, FREEZE, 템포 셰이프, DECAY(0.2–20초), 캐릭터, 시머, 키. 모두 ALL 창에 있고 기본값은 중립입니다.</li><li><strong>템포에 맞춘 Gate Slicer</strong>는 호스트가 재생 중이면 위상을 곡 위치에서 가져옵니다. 슬라이스가 걸리는 박자 위치가 전과 달라질 수 있습니다.</li><li>사용 기간이 2027-08-31까지로 늘었습니다. 새 기능은 자동 시험만 거쳤습니다.</li></ul>
+
 <h2>1.5의 새 기능</h2>
 <ul><li><strong>POST 두 번째 슬롯:</strong> POST 섹션마다 독립된 두 번째 슬롯이 생깁니다(예: 딜레이 두 개 동시 사용). 두 번째 슬롯은 모두 꺼진 채 시작하며 기존 프로젝트의 소리는 같습니다.</li><li><strong>POST 페이지에서 끌어서 순서 바꾸기:</strong> 랙 줄의 그립을 끌어 순서를 바꿉니다.</li><li><strong>Metro Clean이 2채널 베이스 앰프가 됩니다</strong>(MODERN·CLASSIC, O/D SYMMETRY 추가). 저장한 프로젝트는 노브 값을 유지한 채 MODERN으로 열리지만, 기존 VOICING과 HI MID는 없어지고 HIGH PASS와 미드 주파수의 범위가 바뀌어 Metro Clean을 쓰는 프로젝트는 소리가 달라질 수 있습니다.</li><li>레퍼런스 헤드 5종의 새 외관.</li><li>새 Auto Set 단계 추가(모두 기본 꺼짐): Dual 두 리그와 Matrix MID·HIGH 레인의 앰프 설정.</li><li>새 기능은 자동 시험만 거쳤습니다.</li></ul>
 
@@ -63,7 +69,7 @@ nav.lang a{border:1px solid var(--line);border-radius:6px;padding:8px 14px;text-
 <ul><li>Auto Set 단계 7개 추가(모두 기본 꺼짐): 룸 앰비언스(Room Core), Dual 리그·Matrix 레인의 캐비닛 컷, 팩토리 IR 선택, 마이크 배치, 마이크 정렬·블렌드, Dual Blend의 부스트 페달. 합성 신호로만 확인했습니다.</li><li>OBS 필터가 OBS의 필터 저장 중에 넣은 프리셋을 유지합니다.</li><li>모델·파라미터·저장한 프로젝트는 1.4.0-beta.1과 같습니다.</li></ul>
 
 <h2>1.4의 새 기능</h2>
-<ul><li>선택 가능 모델 138종: AMP 36, PRE 51, POST 39, CREATIVE 9, SYNTH 3.</li><li>PRE 보드와 ROUTING 그래프에서 끌어서 바꾸는 신호 순서 편집.</li><li>연주를 따라가는 SYNTH 페이지: 엔진 3종, 오실레이터 3개, 샘플 모드, 모드 매트릭스.</li><li>Room 공간 단계, 6밴드 다이내믹스, LUFS 미터를 갖춘 Studio true-peak 리미터.</li><li>Graphical EQ 그룹 편집, 밴드 SOLO, EQ별 A/B.</li><li>Auto Set 새 단계: 레인 극성, 딜레이 동기화, 팩토리 IR 선택, 악기 판별.</li><li>Easy view, A/B MATCH, 3개 OS의 OBS 필터.</li></ul>
+<ul><li>선택 가능 모델 132종: AMP 30, PRE 51, POST 39, CREATIVE 9, SYNTH 3.</li><li>PRE 보드와 ROUTING 그래프에서 끌어서 바꾸는 신호 순서 편집.</li><li>연주를 따라가는 SYNTH 페이지: 엔진 3종, 오실레이터 3개, 샘플 모드, 모드 매트릭스.</li><li>Room 공간 단계, 6밴드 다이내믹스, LUFS 미터를 갖춘 Studio true-peak 리미터.</li><li>Graphical EQ 그룹 편집, 밴드 SOLO, EQ별 A/B.</li><li>Auto Set 새 단계: 레인 극성, 딜레이 동기화, 팩토리 IR 선택, 악기 판별.</li><li>Easy view, A/B MATCH, 3개 OS의 OBS 필터.</li></ul>
 
 <h2>스크린샷</h2>
 <div class="shots">
