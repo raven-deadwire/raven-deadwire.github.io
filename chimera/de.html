@@ -30,6 +30,12 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:6px}
 nav.lang{display:flex;gap:12px;flex-wrap:wrap;margin-top:40px}
 nav.lang a{border:1px solid var(--line);border-radius:6px;padding:8px 14px;text-decoration:none}
 .back{margin-top:24px;font-size:.9rem}
+.shots a{display:block;cursor:zoom-in;border-radius:6px}.shots a:focus-visible,.shot-close:focus-visible{outline:2px solid var(--gold-hi);outline-offset:2px}
+.shot-view{width:fit-content;max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);margin:auto;padding:10px;box-sizing:border-box;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--fg);overflow:auto}
+.shot-view::backdrop{background:#000c}.shot-view img{width:1180px;max-width:calc(100vw - 46px);cursor:zoom-out}
+.shot-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px;position:sticky;left:0;top:0}.shot-bar p{margin:0}
+.shot-close{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:.4rem .8rem;min-height:44px;cursor:pointer;flex:none}
+@media(max-width:900px){.shot-scroll{overflow:auto;max-height:calc(100dvh - 120px)}.shot-view img{width:900px;max-width:none}}
 </style>
 </head>
 <body>
@@ -80,7 +86,7 @@ nav.lang a{border:1px solid var(--line);border-radius:6px;padding:8px 14px;text-
 
 <h2>Screenshots</h2>
 <div class="shots">
-<figure><img src="img/matrix-amps.webp" width="1180" height="780" loading="lazy" alt="Matrix-Modus: drei Amp-Spuren"><figcaption>Matrix-Modus: drei Amp-Spuren</figcaption></figure><figure><img src="img/cabinet-room.webp" width="1180" height="780" loading="lazy" alt="Cabinet-Raum"><figcaption>Cabinet-Raum</figcaption></figure><figure><img src="img/pre-board.webp" width="1180" height="780" loading="lazy" alt="PRE-Pedalboard: zehn Slots, Signal von rechts nach links"><figcaption>PRE-Pedalboard: zehn Slots, Signal von rechts nach links</figcaption></figure><figure><img src="img/post-rack.webp" width="1180" height="780" loading="lazy" alt="POST-Rack 1"><figcaption>POST-Rack · 1</figcaption></figure><figure><img src="img/post-rack-2.webp" width="1180" height="780" loading="lazy" alt="POST-Rack 2"><figcaption>POST-Rack · 2</figcaption></figure><figure><img src="img/post-rack-3.webp" width="1180" height="780" loading="lazy" alt="POST-Rack 3"><figcaption>POST-Rack · 3: PARALLEL, CASE A</figcaption></figure><figure><img src="img/synth.webp" width="1180" height="780" loading="lazy" alt="SYNTH-Seite"><figcaption>SYNTH-Seite</figcaption></figure><figure><img src="img/easy-view.webp" width="1180" height="780" loading="lazy" alt="Easy View"><figcaption>Easy View</figcaption></figure><figure><img src="img/tone-eq.webp" width="1180" height="780" loading="lazy" alt="TONE EQ"><figcaption>TONE EQ</figcaption></figure><figure><img src="img/filter.webp" width="1180" height="780" loading="lazy" alt="FILTER: zwei Filter mit Modulation"><figcaption>FILTER: zwei Filter mit Modulation</figcaption></figure><figure><img src="img/tuner.webp" width="1180" height="780" loading="lazy" alt="Tuner"><figcaption>Tuner</figcaption></figure><figure><img src="img/routing.webp" width="1180" height="780" loading="lazy" alt="ROUTING: Signalweg (vergrößerter Ausschnitt)"><figcaption>ROUTING: Signalweg (vergrößerter Ausschnitt)</figcaption></figure>
+<figure><a href="img/matrix-amps.webp" aria-label="Vergrößern: Matrix-Modus: drei Amp-Spuren"><img src="img/matrix-amps.webp" width="1180" height="780" loading="lazy" alt="Matrix-Modus: drei Amp-Spuren"></a><figcaption>Matrix-Modus: drei Amp-Spuren</figcaption></figure><figure><a href="img/cabinet-room.webp" aria-label="Vergrößern: Cabinet-Raum"><img src="img/cabinet-room.webp" width="1180" height="780" loading="lazy" alt="Cabinet-Raum"></a><figcaption>Cabinet-Raum</figcaption></figure><figure><a href="img/pre-board.webp" aria-label="Vergrößern: PRE-Pedalboard: zehn Slots, Signal von rechts nach links"><img src="img/pre-board.webp" width="1180" height="780" loading="lazy" alt="PRE-Pedalboard: zehn Slots, Signal von rechts nach links"></a><figcaption>PRE-Pedalboard: zehn Slots, Signal von rechts nach links</figcaption></figure><figure><a href="img/post-rack.webp" aria-label="Vergrößern: POST-Rack 1"><img src="img/post-rack.webp" width="1180" height="780" loading="lazy" alt="POST-Rack 1"></a><figcaption>POST-Rack · 1</figcaption></figure><figure><a href="img/post-rack-2.webp" aria-label="Vergrößern: POST-Rack 2"><img src="img/post-rack-2.webp" width="1180" height="780" loading="lazy" alt="POST-Rack 2"></a><figcaption>POST-Rack · 2</figcaption></figure><figure><a href="img/post-rack-3.webp" aria-label="Vergrößern: POST-Rack 3"><img src="img/post-rack-3.webp" width="1180" height="780" loading="lazy" alt="POST-Rack 3"></a><figcaption>POST-Rack · 3: PARALLEL, CASE A</figcaption></figure><figure><a href="img/synth.webp" aria-label="Vergrößern: SYNTH-Seite"><img src="img/synth.webp" width="1180" height="780" loading="lazy" alt="SYNTH-Seite"></a><figcaption>SYNTH-Seite</figcaption></figure><figure><a href="img/easy-view.webp" aria-label="Vergrößern: Easy View"><img src="img/easy-view.webp" width="1180" height="780" loading="lazy" alt="Easy View"></a><figcaption>Easy View</figcaption></figure><figure><a href="img/tone-eq.webp" aria-label="Vergrößern: TONE EQ"><img src="img/tone-eq.webp" width="1180" height="780" loading="lazy" alt="TONE EQ"></a><figcaption>TONE EQ</figcaption></figure><figure><a href="img/filter.webp" aria-label="Vergrößern: FILTER: zwei Filter mit Modulation"><img src="img/filter.webp" width="1180" height="780" loading="lazy" alt="FILTER: zwei Filter mit Modulation"></a><figcaption>FILTER: zwei Filter mit Modulation</figcaption></figure><figure><a href="img/tuner.webp" aria-label="Vergrößern: Tuner"><img src="img/tuner.webp" width="1180" height="780" loading="lazy" alt="Tuner"></a><figcaption>Tuner</figcaption></figure><figure><a href="img/routing.webp" aria-label="Vergrößern: ROUTING: Signalweg (vergrößerter Ausschnitt)"><img src="img/routing.webp" width="1180" height="780" loading="lazy" alt="ROUTING: Signalweg (vergrößerter Ausschnitt)"></a><figcaption>ROUTING: Signalweg (vergrößerter Ausschnitt)</figcaption></figure>
 </div>
 <p><small>Aufgenommen aus einem Linux-Build des 1.8.0-beta.1-Quellstands bei 100 %.</small></p>
 
@@ -92,5 +98,19 @@ nav.lang a{border:1px solid var(--line);border-radius:6px;padding:8px 14px;text-
 </nav>
 <p class="back"><a href="/">raven-deadwire.github.io</a></p>
 </main>
+<dialog class="shot-view" aria-labelledby="shot-title"><div class="shot-bar"><p id="shot-title"></p><button class="shot-close" type="button" autofocus>Schließen</button></div><div class="shot-scroll"><img alt="" width="1180" height="780"></div></dialog>
+<script>
+(()=>{
+ const view=document.querySelector('.shot-view');
+ if(!view.showModal)return; // the links still open the picture itself
+ const big=view.querySelector('img'),title=view.querySelector('p');
+ document.querySelectorAll('.shots a').forEach(a=>a.addEventListener('click',e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+  e.preventDefault();const img=a.querySelector('img');
+  big.src=a.href;big.alt=title.textContent=img.alt;view.showModal();
+ }));
+ view.addEventListener('click',e=>{if(e.target===view||e.target===big||e.target.closest('button'))view.close();});
+})();
+</script>
 </body>
 </html>
